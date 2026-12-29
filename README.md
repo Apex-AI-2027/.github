@@ -11,7 +11,7 @@ Apex AI 2027 - top AI tools and assistants - 2027 edition.
 
 ## Repositories
 - [Apex-Claude-Pro-2027](https://github.com/Apex-AI-2027/Apex-Claude-Pro-2027)
-- [Apex-Midjourney-2027](https://github.com/Apex-AI-2027/Apex-Midjourney-2027)
+- [Apex-Midjourney-Pro-2027](https://github.com/Apex-AI-2027/Apex-Midjourney-Pro-2027)
 
 ## Contacts
 - Website: [macboost-labs-2027.netlify.app](https://macboost-labs-2027.netlify.app/)
